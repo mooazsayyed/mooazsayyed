@@ -12,8 +12,8 @@ I run Kubernetes platforms on-prem: GitOps, secrets, CI/CD security and recovery
 
 **Now building**
 
-[`mintlayer-node-platform`](https://github.com/mooazsayyed/mintlayer-node-platform): a hardened Helm chart and Go Prometheus exporter for Mintlayer blockchain nodes, with a signed supply chain. CI runs a real testnet node on kind and runs a failure drill on every push.
+[`mintlayer-node-platform`](https://github.com/mooazsayyed/mintlayer-node-platform): running Mintlayer blockchain nodes on Kubernetes. Early work.
 
-**Stack:** Kubernetes (RKE2) · Argo CD · Helm · GitLab CI / GitHub Actions · OpenBao · Traefik · MetalLB · Prometheus / Grafana / Loki · Terraform · Go · Python
+**Stack:** Kubernetes (RKE2) · Argo CD · Helm · GitLab CI / GitHub Actions · OpenBao · Traefik · MetalLB · Prometheus / Grafana / Loki · Terraform · Python
 
 [mooazsayyed.com](https://mooazsayyed.com) · [LinkedIn](https://www.linkedin.com/in/mooazsayyed)
